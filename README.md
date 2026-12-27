@@ -40,9 +40,11 @@ brew install --cask hammerspoon
 | 配置项 | 用法 |
 | --- | --- |
 | `modifiers`、`key` | 默认使用 Control + Option + 空格 |
+| `preferredMicrophone` | 默认优先询问是否使用 `Wireless Mic RX`。按系统输入设备全名匹配，忽略英文字母大小写。设为 `""` 可始终使用系统默认输入。选择仅用于听写，重载配置或录音时检测到设备已断开后重置。 |
 | `model` | `~/whisper/models/` 下的模型文件名。安装脚本只下载并校验默认模型 |
 | `language`、`prompt` | 默认自动检测语言，使用中日英混合提示词 |
 | `silenceDb` | 峰值低于 -60 dBFS 时跳过识别。轻声说话被过滤时可调至 -65。环境噪声也可能超过阈值 |
+| `silencePromptSeconds` | 连续静音 10 秒后提示切换输入设备，设为 0 关闭。选择 Keep listening 或按 Esc 可继续录音，声音恢复后才会再次提醒。切换仅对当次录音生效，结束后按顺序合并有声片段。 |
 | `saveHistory` | 默认 `true`，持续保存录音和转录记录。设为 `false` 可停止新增记录，已有文件保留 |
 | `restoreClipboard` | 默认 `true`，快捷键粘贴约 0.6 秒后恢复剪贴板。期间复制的新内容优先保留。设为 `false` 可在剪贴板保留识别结果 |
 

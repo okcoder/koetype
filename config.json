@@ -1,0 +1,13 @@
+{
+  "modifiers": [
+    "ctrl",
+    "option"
+  ],
+  "key": "space",
+  "model": "ggml-large-v3-turbo.bin",
+  "language": "auto",
+  "prompt": "以下是中日语混合的日常对话与技术开发内容，包含常见的日语词汇和英文术语。例如：手順、電車、大丈夫、Spring Boot、TypeScript、Python、API。请使用简体中文标点符号。",
+  "silenceDb": -60,
+  "saveHistory": true,
+  "restoreClipboard": true
+}
